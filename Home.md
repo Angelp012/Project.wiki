@@ -12,5 +12,5 @@ The system aims to solve problems such as difficulties in finding suitable renta
 Reliance on technology- The house rental system rely heavily on technology and internet connectivity.
 Limited property verification- The system may have limited verification on the accuracy of property listings
 ## CHALLENGES
-The system can only save data for the user who is logged in 
+The system can only save data for the user who is logged in it does not store data to a server but only stores data to local storage
 
